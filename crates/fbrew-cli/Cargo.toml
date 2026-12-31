@@ -16,3 +16,9 @@ fbrew-store = { path = "../fbrew-store" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
+flate2 = "1"
+tar = "0.4"
+tempfile = "3"
+
+[dev-dependencies]
+tempfile = "3"
