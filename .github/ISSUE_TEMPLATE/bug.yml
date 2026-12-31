@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a reproducible problem with FusionBrew.
+body:
+    - type: textarea
+      id: reproduction
+      attributes:
+          label: Revision, environment and steps to reproduce
+          description: Exclude secrets and private data.
+      validations:
+          required: true
+    - type: textarea
+      id: outcome
+      attributes:
+          label: Expected and observed behavior
+      validations:
+          required: true

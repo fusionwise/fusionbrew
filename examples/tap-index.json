@@ -1,0 +1,11 @@
+{
+    "schema_version": 1,
+    "tap_name": "core",
+    "revision": "test",
+    "entries": [
+        {
+            "rel_path": "formula/ripgrep.toml",
+            "sha256": "1c0b2622a5b6b7faaa63d564511cc62bf7ecb606cfbaacd74dbec8142e1b918b"
+        }
+    ]
+}

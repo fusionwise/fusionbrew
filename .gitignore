@@ -1,0 +1,12 @@
+.DS_Store
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+.claude/
+.remember/
+.superpowers/
+/dist/
+__pycache__/
+/target/
