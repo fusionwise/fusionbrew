@@ -24,3 +24,7 @@ Pull requests and pushes to `main` run the checks. Tags matching `v*` repeat the
 License: [Apache-2.0](LICENSE).
 
 The CLI reads `tap-index.json`, checks each manifest digest and reports the proposed content-addressed path. This does not verify the publisher or install the artifact.
+
+## Engineering policy
+
+[Organization rules for contributors and agents](AGENTS.md) · [Review process](CONTRIBUTING.md)

@@ -7,6 +7,7 @@ setup:
 	cargo fetch --locked
 
 lint:
+	python3 scripts/check_policy.py
 	python3 scripts/check_docs.py
 	cargo fmt --all --check
 	cargo clippy --locked --workspace --all-targets -- -D warnings

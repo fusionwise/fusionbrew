@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 The fbrew CLI reads a directory of TOML manifests. Keep filesystem access in the CLI, parsing in fbrew-manifest and selection in fbrew-resolver. Never treat parsing as proof of artifact authenticity.
 
+@AGENTS.md
+
 ## Verification
 
 - Prerequisites: stable Rust (edition 2024), rustfmt and Clippy. Run `make setup` first.

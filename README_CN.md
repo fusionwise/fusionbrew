@@ -20,3 +20,7 @@ make check
 许可：[点击查看](LICENSE)。
 
 客户端读取 `tap-index.json`，校验每份清单摘要并计算存储路径，不验证发布者身份或执行安装。
+
+## 工程规范
+
+[成员与 Agent 统一规范](AGENTS.md) · [提交与评审流程](CONTRIBUTING.md)

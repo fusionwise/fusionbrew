@@ -10,6 +10,8 @@ permissions:
     contents: read
 
 jobs:
+    policy:
+        uses: fusionwise/.github/.github/workflows/standards.yml@396f3d349c4ec5dfe3979b73763421144bd6c4fa
     verify:
         runs-on: ubuntu-24.04
         timeout-minutes: 20

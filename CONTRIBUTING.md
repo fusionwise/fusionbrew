@@ -10,3 +10,7 @@ The fbrew CLI reads a directory of TOML manifests. Keep filesystem access in the
 4. Update both READMEs and CHANGELOG.md for user-facing changes. Describe compatibility and rollback impact.
 
 Use synthetic fixtures. Report security issues using [the private reporting process](SECURITY.md).
+
+## Organization standards
+
+Follow [AGENTS.md](AGENTS.md) and the [engineering guide](https://github.com/fusionwise/.github/blob/main/docs/engineering.md). Report the exact tested revision and clearly separate local, CI, device and production results.
